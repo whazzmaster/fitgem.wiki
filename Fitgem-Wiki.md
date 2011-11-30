@@ -7,4 +7,4 @@ Welcome to the fitgem wiki!
 * [fitgem documentation](http://rubydoc.info/github/whazzmaster/fitgem/master/frames)
 
 ## Using fitgem
-* The OAuth Process with fitgem and fitbit
+* [The OAuth Process with fitgem and fitbit][The OAuth Process]
